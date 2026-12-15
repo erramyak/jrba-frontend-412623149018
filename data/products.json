@@ -5,69 +5,79 @@
         "name": "Foxtail Millet 1 kg",
         "category": "Millets",
         "price": 120,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P01.jpg"
     },
     {
         "id": "P02",
         "name": "Little Millet 1 kg",
         "category": "Millets",
         "price": 110,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P02.jpg"
     },
     {
         "id": "P03",
         "name": "Kodo Millet 1 kg",
         "category": "Millets",
         "price": 130,
-        "inStock": false
+        "inStock": false,
+        "image": "image/P03.jpg"
     },
     {
         "id": "P04",
         "name": "Cold-pressed Groundnut Oil 1 L",
         "category": "Oils",
         "price": 320,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P04.jpg"
     },
     {
         "id": "P05",
         "name": "Cold-pressed Sesame Oil 1 L",
         "category": "Oils",
         "price": 450,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P05.jpg"
     },
     {
         "id": "P06",
         "name": "Coconut Oil 500 ml",
         "category": "Oils",
         "price": 210,
-        "inStock": false
+        "inStock": false,
+        "image": "image/P06.jpg"
     },
     {
         "id": "P07",
         "name": "Turmeric Powder 200 g",
         "category": "Spices",
         "price": 90,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P07.jpg"
     },
     {
         "id": "P08",
         "name": "Sambar Powder 200 g",
         "category": "Spices",
         "price": 85,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P08.jpg"
     },
     {
         "id": "P09",
         "name": "Ragi Murukku 200 g",
         "category": "Snacks",
         "price": 70,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P09.jpg"
     },
     {
         "id": "P10",
         "name": "Millet Laddu (pack of 6)",
         "category": "Snacks",
         "price": 150,
-        "inStock": true
+        "inStock": true,
+        "image": "image/P10.jpg"
     }
 ]
